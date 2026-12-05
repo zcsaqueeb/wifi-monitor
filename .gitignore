@@ -1,0 +1,23 @@
+# Local router credentials and network/device history
+router_login.json
+wifi_data.json
+wifi_data.tmp
+
+# Diagnostics and logs
+router_debug.txt
+wifi_monitor.log
+*.log
+
+# Downloaded IEEE vendor database
+oui.csv
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment variables
+.env
+.env.*
